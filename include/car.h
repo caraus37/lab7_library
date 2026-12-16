@@ -1,6 +1,7 @@
 #ifndef CAR_H
 #define CAR_H
 
+#include <stddef.h>
 #include <stdio.h>
 
 typedef struct {
