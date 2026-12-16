@@ -12,6 +12,10 @@ add_executable(lab7_library
         src/inventory.c
         src/storage.c
         src/menu.c
+        include/inventory.h
+        include/storage.h
+        include/menu.h
+        include/car.h
 )
 
 target_include_directories(lab7_library PRIVATE include)
