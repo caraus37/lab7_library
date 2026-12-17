@@ -1,6 +1,10 @@
-#include <stdio.h>
-//test
+#include "inventory.h"
+#include "menu.h"
+
 int main(void) {
-    printf("Hello, world!\n");
+    inventory_t inventory;
+    init_inventory(&inventory);
+    run_menu(&inventory);
+    free_inventory(&inventory);
     return 0;
 }
